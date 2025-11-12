@@ -1,0 +1,5 @@
+# Development Environment Variables
+aws_region = "us-east-1"
+project_name = "viral-clip-generation"
+key_pair_name = "viral-clip-generation-dev-key"
+allowed_ssh_cidr = "0.0.0.0/0"  # Change this to your IP range

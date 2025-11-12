@@ -1,0 +1,22 @@
+# Example terraform.tfvars file
+# Copy this file and rename it to terraform.tfvars, then modify the values as needed
+
+# AWS Configuration
+aws_region = "us-east-1"
+environment = "production"
+
+# Project Configuration
+project_name = "viral-clip-generation"
+
+# EC2 Configuration
+instance_type = "t3.large"
+key_pair_name = "your-key-pair-name"  # Replace with your actual key pair name
+
+# TTL Configuration Placeholders
+initial_clips_ttl_days = 7   # Days before initial clips are automatically deleted
+clip_metadata_ttl_days = 30  # Days before clip metadata expires in DynamoDB
+
+# Network Security
+vpc_cidr = "10.0.0.0/16"
+public_subnet_cidr = "10.0.1.0/24"
+allowed_ssh_cidr = "0.0.0.0/0"  # CHANGE THIS: Restrict to your IP range for security
